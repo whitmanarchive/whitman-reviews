@@ -17,7 +17,7 @@
             <respStmt>
                <resp>Transcription, encoding</resp>
                <persName xml:id="jn">Jesse Nguyen</persName>
-               
+               <persName xml:id="km">Kevin McMullen</persName>
             </respStmt>
             <sponsor>Center for Digital Research in the Humanities, University of Nebraska-Lincoln</sponsor>
             <sponsor>University of Iowa</sponsor>
@@ -48,7 +48,7 @@
                      <choice><orig>unsigned</orig>
                         <reg>unknown</reg></choice>
                   </author>
-                  <title level="m" type="main">Walt Whitman</title>
+                  <title level="a" type="main">Walt Whitman</title>
                </analytic>
                <monogr>
                   <title level="j">Rochester Herald</title>
@@ -66,20 +66,23 @@
           <p>The electronic text for this file was prepared by <title level="m">Whitman Archive</title> staff, who transcribed the text from a representation of the original (e.g., digital scan or other electronic reproduction, microfilm copy).</p>
        </encodingDesc>
       <revisionDesc>
-         <change who="#jn" when="2026-09-11">Transcribed and encoded</change>
+         <change when="2026-09-14" who="#km">proofed</change>
+         <change when="2026-09-11" who="#jn">transcribed and encoded</change>
       </revisionDesc>
    </teiHeader>
    <text>
       <body>
          <head type="main">Walt Whitman.</head>
-         <p>Leaves of Grass. Walt Whitman's poems complete. Philadelphia; Rees Welsh &amp; Co. 12 mo., cloth., 382 pp. Price, $2.</p>
-         <p>Anything like a review of Walt. Whitman's poems, is impossible in a limited space. Notwithstanding the complimentary notices "the good gray poet" has received from one or two English magazines, and from a few American sources, he is not understood, or else his poems remain, as many have all along thought, a sort of bosh that is made to adhere by an assortment of gluey words. If the Massachusetts censor had kept his opinion to himself that the book was immoral, when it was in the press of James R. Osgood &amp; Co., it is probable that its sale would not have been sufficient to pay expenses. The opinion was not jusitifed, but in deference to it the Osgoods declined to issue the book, and by an arrangement the plates were transferred to the present publishers. Public curiosity having been piqued by the controversy, there has been more demand for the book, and it is not improbable that it will yield a little money yet. For the many who know nothing of how Walt Whitman writes, extracts from this bulky volume, picked out not at random, and yet not with extraordinary labor to select the best, will be made. They represent Walt Whitman, and show the manner of the man's poetic thought. One of his poems commences:</p>
-         <p>
+         
+         <p>LEAVES OF GRASS. Walt Whitman's poems complete. Philadelphia; Rees Welsh &amp; Co. 12 mo., cloth., 382 pp. Price, $2.</p>
+         
+         <p>Anything like a review of Walt. Whitman's poems, is impossible in a limited space. Notwithstanding the complimentary notices "the good gray poet" has received from one or two English magazines, and from a few American sources, he is not understood, or else his poems remain, as many have all along thought, a sort of bosh that is made to adhere by an assortment of gluey words. If the Massachusetts censor had kept his opinion to himself that the book was immoral, when it was in the press of James R. Osgood &amp; Co., it is probable that its sale would not have been sufficient to pay expenses. The opinion was not jusitifed, but in deference to it the Osgoods declined to issue the book, and by an arrangement the plates were transferred to the present publishers. Public curiosity having been piqued by the controversy, there has been more demand for the book, and it is not improbable that it will yield a little money yet. For the many who know nothing of how Walt Whitman writes, extracts from this bulky volume, picked out not at random, and yet not with extraordinary labor to select the best, will be made. They represent Walt Whitman, and show the manner of the man's poetic thought. One of his poems commences:
+            
             <q>
                <floatingText>
                   <body>
                      <lg type="linegroup">
-                        <l>Give me the splendid silent sun with all his beams full dazzling,</l>
+                        <l>Give me the splendid silent sun with all his beams full-dazzling,</l>
                         <l>Give me the juicy <choice><sic>autuminal</sic><corr>autumnal</corr></choice> fruit ripe and red from the orchard,</l>
                         <l>Give me a field where the unmow'd grass grows</l>
                         <l>Give me an arbor, give me the trellis'd grape,</l>
@@ -88,7 +91,7 @@
                         <l>Give me odorous at sunrise a garden of beautiful flowers where I can walk undistrub'd,</l>
                         <l>Give me for marriage a sweet-breath'd woman of whom I should never tire,</l>
                         <l>Give me a perfect child, give me away aside from the noise of the world a rural domestic life,</l>
-                        <l>Give me to warbie spontaneous songs recluse by myself, for my own ears only,</l>
+                        <l>Give me to warble spontaneous songs recluse by myself, for my own ears only,</l>
                         <l>Give me solitude, give me nature, give me again O nature your primal sanities !</l>
                      </lg>
                   </body>
@@ -102,32 +105,35 @@
                <body>
                   <lg type="linegroup">
                      <l>Weave in, weave in, my hardy life,</l>
-                     <l>Weave yet a soldier strong and tall for great campaigns to come,</l>
+                     <l>Weave yet a soldier strong and full for great campaigns to come,</l>
                      <l>Weave in red blood, weave sinews in like ropes, the senses, sight weave in,</l>
                      <l>Weave lasting sure, weave day and night the weft, the warp, incessant weave, tire not</l>
                      <l>(We know not what the use O life, nor know the aim, the end, nor really aught we know,</l>
                      <l>But know the work, the need goes on and shall go on, the death-envelop'd march of peace as well as war goes on,)</l>
                      <l>For great campaigns of peace the same the wiry threads to weave,</l>
-                     <l>We known not why or what, yet weave, forever weave,</l>
+                     <l>We <choice><sic>known</sic><corr>know</corr></choice> not why or what, yet weave, forever weave.</l>
                   </lg>
                </body>
             </floatingText>
-         </q></p>
+         </q>
+         </p>
          
          <p>Here are two stanzas from a "Song at Sunset":
+            
             <q>
          <floatingText>
             <body>
                 <lg type="linegroup">
-                   <l>Splendor offended day floating and filling me,</l>
+                   <l>Splendor of ended day floating and filling me,</l>
                    <l>Hour prophetic, hour resuming the past,</l>
                    <l>Inflating my <choice><sic>throot</sic><corr>throat</corr></choice>, you divine average,</l>
                    <l>You earth and life till the last ray gleams I sing.</l>
                 </lg>
+               
                <lg type="linegroup">
                    <l>Open mouth of my soul uttering gladness,</l>
                    <l>Eyes of my soul seeing perfection,</l>
-                   <l>Natural life of me <choice><orig>faith fully</orig><reg>faithfully</reg></choice> praising things,</l>
+                   <l>Natural life of me <choice><orig>faith fully</orig><reg>faithfully</reg></choice> <choice><sic>prais ng</sic><corr>praising</corr></choice> things,</l>
                    <l>Corroborating forever the triumph of things.</l>
                 </lg>
             </body>
