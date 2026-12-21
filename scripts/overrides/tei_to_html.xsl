@@ -243,13 +243,13 @@
 
   <!-- sic and corr -->
   <!-- overriding because (in anc.00062 at least) sic is shown and corr is hidden -->
-  <xsl:template match="choice[child::sic]">
+ <!-- <xsl:template match="choice[child::sic]">
     <span class="tei_choice">
       <span class="tei_sic tei_sic_no_strikethrough">
         <xsl:value-of select="sic"/>&#8203;
       </span>
     </span>
-  </xsl:template>
+  </xsl:template>-->
 <!-- / sic and corr -->
 
 
